@@ -4,6 +4,7 @@
 <p align="center"><strong>BẢN THỬ NGHIỆM</strong>　·　Apple Silicon　·　macOS 14 trở lên</p>
 <p align="center">
   <a href="https://github.com/abuu1424/May-Notch/releases/download/v8.0.0-beta.1/May-8.0.0-beta.1-arm64.zip"><strong>↓ Tải Mây cho Mac (.zip)</strong></a>　·　
+  <a href="#demo">Xem GIF</a>　·　
   <a href="#cai-dat">Cài đặt</a>　·　
   <a href="#cap-quyen">Cấp quyền</a>　·　
   <a href="#go-loi">Gỡ lỗi</a>　·　
@@ -46,15 +47,40 @@ Chỉ tiếp tục nếu bạn tin tưởng nguồn tải và đã kiểm tra t�
 
 Nếu macOS báo ứng dụng chứa phần mềm độc hại, sẽ gây hại cho máy hoặc đã bị sửa đổi, **hãy dừng lại**. Giữ nguyên các biện pháp bảo vệ của macOS. [Đọc hướng dẫn mở ứng dụng an toàn của Apple](https://support.apple.com/vi-vn/102445).
 
+<a id="demo"></a>
 ## 02　Thử Mây trong một phút
+
+<table>
+<tr>
+<td align="center" width="58%"><strong>Mở và thu gọn notch</strong></td>
+<td align="center" width="42%"><strong>Mướp trong giờ học</strong></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/notch.gif" width="340" alt="Notch mở rộng để hiện trình phát và ba dòng lời rồi thu về hai cánh nhỏ."></td>
+<td align="center"><img src="docs/images/muop.gif" width="215" alt="Mướp đeo tai nghe, lim dim rồi nhảy lên khi đang đọc sách."></td>
+</tr>
+</table>
+
+**Rèm âm lượng** · Tăng âm lượng để thu rèm, giảm để rèm khép lại.
+
+![Rèm lụa thu sang phải rồi giãn về trái theo mức âm lượng.](docs/images/silk.gif)
+
+**Độ sáng** · Mặt trời lên cao khi màn hình sáng hơn rồi hạ xuống khi trời tối dần.
+
+![Mặt trời di chuyển và nền chuyển từ xanh đậm sang vàng khi tăng độ sáng rồi trở về mức ban đầu.](docs/images/sunrise.gif)
+
+<details>
+<summary>Xem ảnh tĩnh của hai thanh điều khiển và trang Học tập</summary>
 
 ![Notch thu gọn với rèm âm lượng 42% và mặt trời biểu thị độ sáng 85%.](docs/images/controls.png)
 
-**Thử rèm và nắng.** Bấm notch → **Cài đặt → Hiệu ứng và xem thử**. Bấm **Thử rèm** hoặc **Thử nắng** để xem chuyển động mà vẫn giữ nguyên âm lượng và độ sáng. Bạn có thể thử trước khi cấp Trợ năng.
+![Trang Học tập với Mướp, đồng hồ 25 phút và nút đặt mục tiêu.](docs/images/study.png)
+
+</details>
+
+**Thử hiệu ứng.** Bấm notch → **Cài đặt → Hiệu ứng và xem thử**. Chọn **Thử rèm**, **Thử nắng** hoặc **Thử Mướp** để xem chuyển động mà vẫn giữ nguyên âm lượng và độ sáng. Bạn có thể thử trước khi cấp Trợ năng.
 
 **Nghe nhạc.** Phát một bài trên YouTube trong Chrome hoặc ứng dụng Spotify. Bấm chuột phải lên notch, chọn **YouTube · Chrome** hoặc **Spotify** rồi làm theo [hướng dẫn kết nối](#nhac). Bấm tên bài để hiện lời. Bật **Lời nhỏ cạnh notch** nếu muốn đọc khi thu gọn.
-
-![Trang Học tập với Mướp, đồng hồ 25 phút và nút đặt mục tiêu.](docs/images/study.png)
 
 **Học cùng Mướp.** Chọn **Học tập → Bắt đầu phiên 25 phút**. Vào **Mục tiêu và phiên học** để đặt mục tiêu trong ngày. Cảnh vật thay đổi theo thời gian học.
 
