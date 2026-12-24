@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Mây Beta</string>
+	<key>CFBundleExecutable</key>
+	<string>May</string>
+	<key>CFBundleIconFile</key>
+	<string>May.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.may.notch</string>
+	<key>CFBundleName</key>
+	<string>Mây</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>8.0</string>
+	<key>CFBundleVersion</key>
+	<string>29</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Mây cần đọc bài hát và điều khiển phát nhạc trên YouTube trong Chrome hoặc Spotify.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Mây nhận biết giọng hát và nhạc dạo trong Chrome hoặc Spotify để căn lời suốt bài khi thiếu mốc. Xử lý trên máy, không lưu âm thanh.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Mây đọc lịch học, nhắc hạn và cập nhật sự kiện của bài tập bạn chọn liên kết.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Mây 8.0 · Beta 1 · Bản thử nghiệm</string>
+</dict>
+</plist>
